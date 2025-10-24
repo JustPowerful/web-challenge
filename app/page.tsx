@@ -33,7 +33,7 @@ export default function Home() {
             </li>
             <li>
               Some flags are in cookies, localStorage, or in static files under{" "}
-              <code>/public</code>.
+              <code>/</code>.
             </li>
             <li>
               Read challenge descriptions on the challenge pages. They include
