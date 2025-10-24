@@ -80,33 +80,33 @@ export default function Medium() {
 
       <section className="mb-6">
         <h2 className="font-medium">1) Cookie</h2>
-        <p className="text-zinc-700">
+        {/* <p className="text-zinc-700">
           The flag is stored in a cookie named <code>medium_flag</code>. Inspect
           cookies or run <code>document.cookie</code>.
-        </p>
+        </p> */}
       </section>
 
       <section className="mb-6">
         <h2 className="font-medium">2) Token in localStorage</h2>
-        <p className="text-zinc-700">
+        {/* <p className="text-zinc-700">
           A token is in localStorage under <code>{"medium_token"}</code>. Decode
           the token's payload (base64) to find the flag.
-        </p>
+        </p> */}
       </section>
 
       <section className="mb-6">
-        <h2 className="font-medium">3) Odd-click button</h2>
-        <p className="text-zinc-700">
+        <h2 className="font-medium">3) Click the button👀</h2>
+        {/* <p className="text-zinc-700">
           Click the button; the flag appears only when the button was clicked an
           odd number of times.
-        </p>
+        </p> */}
         <button
           onClick={handleClick}
           className="mt-2 px-4 py-2 bg-slate-200 rounded"
         >
           Click me
         </button>
-        {clicks % 2 === 1 && (
+        {clicks === 5 && (
           <div className="mt-2 p-2 border">
             {String.fromCharCode(
               0x46,
@@ -142,11 +142,11 @@ export default function Medium() {
       </section>
 
       <section className="mb-6">
-        <h2 className="font-medium">4) Off-screen paragraph</h2>
-        <p className="text-zinc-700">
+        <h2 className="font-medium">4) The flag got out of the screeen!!!!!</h2>
+        {/* <p className="text-zinc-700">
           The flag is in a &lt;p&gt; that has been moved offscreen using CSS.
           Inspect styles or remove the left offset.
-        </p>
+        </p> */}
         <p style={{ position: "relative", left: "-100%" }}>
           {String.fromCharCode(
             0x46,

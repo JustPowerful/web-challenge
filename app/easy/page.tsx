@@ -76,9 +76,9 @@ export default function Easy() {
 
       <section className="mb-6">
         <h2 className="font-medium">1) Inspect the elements</h2>
-        <p className="text-zinc-700">
+        {/* <p className="text-zinc-700">
           The flag is stored as an attribute on an element — inspect it.
-        </p>
+        </p> */}
         <div
           id="easy1"
           data-flag={String.fromCharCode(
@@ -152,28 +152,30 @@ export default function Easy() {
           A JS variable contains the base64-encoded flag. Find and decode it
           (for example use atob).
         </p>
-        <pre className="mt-2 p-3 bg-black/5 rounded">window.easyFlagB64</pre>
+        {/* <pre className="mt-2 p-3 bg-black/5 rounded">window.easyFlagB64</pre> */}
       </section>
 
       <section className="mb-6">
-        <h2 className="font-medium">4) /flag route</h2>
-        <p className="text-zinc-700">
+        <h2 className="font-medium">4) search for a route</h2>
+        {/* <p className="text-zinc-700">
           Open <code>/flag</code> on this site to see the flag.
         </p>
         <Link href="/flag" className="inline-block mt-2 text-blue-600">
           Go to /flag
-        </Link>
+        </Link> */}
       </section>
 
       <section className="mb-6">
-        <h2 className="font-medium">5) localStorage</h2>
-        <p className="text-zinc-700">
+        <h2 className="font-medium">
+          5) search something in the browser's storage
+        </h2>
+        {/* <p className="text-zinc-700">
           The flag is stored in localStorage. Inspect it via the Application tab
           or console.
-        </p>
-        <pre className="mt-2 p-3 bg-black/5 rounded">
+        </p> */}
+        {/* <pre className="mt-2 p-3 bg-black/5 rounded">
           {"localStorage.getItem('easy_local_flag')"}
-        </pre>
+        </pre> */}
       </section>
     </div>
   );

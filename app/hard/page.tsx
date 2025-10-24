@@ -21,20 +21,9 @@ export default function Hard() {
       <h1 className="text-3xl font-semibold mb-4">Hard challenges</h1>
 
       <section className="mb-6">
-        <h2 className="font-medium">1) WASM Forensics</h2>
-        <p className="text-zinc-700">
-          Fetch <code>/secret.wasm</code> as binary and scan for printable ASCII
-          sequences {"(e.g. FLAG{...})"}.
-        </p>
-        <button
-          onClick={scanWasm}
-          className="mt-2 px-4 py-2 bg-slate-200 rounded"
-        >
-          Fetch & scan /secret.wasm
-        </button>
-        {wasmResult && (
-          <div className="mt-2 p-2 border">Result: {wasmResult}</div>
-        )}
+        <h2 className="font-medium">1) The WASM Expert 💪</h2>
+        <p className="text-zinc-700">Go to the WASM file</p>
+        {/* /secret.wasm */}
       </section>
 
       <section className="mb-6">
