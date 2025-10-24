@@ -22,13 +22,13 @@ export default function Hard() {
 
       <section className="mb-6">
         <h2 className="font-medium">1) The WASM Expert 💪</h2>
-        <p className="text-zinc-700">Go to the WASM file</p>
+        <p className="">Go to the WASM file</p>
         {/* /secret.wasm */}
       </section>
 
       <section className="mb-6">
         <h2 className="font-medium">2) Client-derived AES (mock)</h2>
-        <p className="text-zinc-700">
+        <p className="">
           Pieces of the decryption input are split across two JS files in{" "}
           <code>/public</code>. Inspect <code>/aes.part1.js</code> and{" "}
           <code>/aes.part2.js</code>. A ciphertext (base64) is present on this
@@ -68,7 +68,7 @@ export default function Hard() {
 
       <section className="mb-6">
         <h2 className="font-medium">3) Service Worker Vault</h2>
-        <p className="text-zinc-700">
+        <p className="">
           A service worker under <code>/sw.js</code> contains a secret and
           responds to a precise postMessage handshake. Inspect{" "}
           <code>/sw.js</code> in the Network/Sources panel and use{" "}

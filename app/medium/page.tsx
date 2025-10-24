@@ -102,7 +102,7 @@ export default function Medium() {
         </p> */}
         <button
           onClick={handleClick}
-          className="mt-2 px-4 py-2 bg-slate-200 rounded"
+          className="mt-2 px-4 py-2 bg-slate-700 rounded cursor-pointer"
         >
           Click me
         </button>

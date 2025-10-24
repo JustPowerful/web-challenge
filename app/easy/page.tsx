@@ -111,7 +111,7 @@ export default function Easy() {
 
       <section className="mb-6">
         <h2 className="font-medium">2) Hidden H1</h2>
-        <p className="text-zinc-700">
+        <p className="">
           An H1 contains the flag but is styled invisible. Make it visible via
           DevTools.
         </p>
@@ -148,7 +148,7 @@ export default function Easy() {
 
       <section className="mb-6">
         <h2 className="font-medium">3) Base64 in JS</h2>
-        <p className="text-zinc-700">
+        <p className="">
           A JS variable contains the base64-encoded flag. Find and decode it
           (for example use atob).
         </p>
