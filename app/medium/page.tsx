@@ -79,7 +79,7 @@ export default function Medium() {
       <h1 className="text-3xl font-semibold mb-4">Medium challenges</h1>
 
       <section className="mb-6">
-        <h2 className="font-medium">1) Cookie</h2>
+        <h2 className="font-medium">1) You've never eaten cookies before!!!!!</h2>
         {/* <p className="text-zinc-700">
           The flag is stored in a cookie named <code>medium_flag</code>. Inspect
           cookies or run <code>document.cookie</code>.
@@ -87,7 +87,7 @@ export default function Medium() {
       </section>
 
       <section className="mb-6">
-        <h2 className="font-medium">2) Token in localStorage</h2>
+        <h2 className="font-medium">2) flag is stored find it</h2>
         {/* <p className="text-zinc-700">
           A token is in localStorage under <code>{"medium_token"}</code>. Decode
           the token's payload (base64) to find the flag.

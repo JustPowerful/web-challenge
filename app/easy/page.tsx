@@ -75,7 +75,7 @@ export default function Easy() {
       <h1 className="text-3xl font-semibold mb-4">Easy challenges</h1>
 
       <section className="mb-6">
-        <h2 className="font-medium">1) Inspect the elements</h2>
+        <h2 className="font-medium">1) F12</h2>
         {/* <p className="text-zinc-700">
           The flag is stored as an attribute on an element — inspect it.
         </p> */}
@@ -102,7 +102,7 @@ export default function Easy() {
             0x67,
             0x7d
           )}
-          className="mt-2 p-3 border rounded bg-white"
+          className="mt-2 p-3 border rounded"
         >
           This element contains a data attribute. (Hint: check Attributes in
           DevTools)
@@ -110,10 +110,9 @@ export default function Easy() {
       </section>
 
       <section className="mb-6">
-        <h2 className="font-medium">2) Hidden H1</h2>
+        <h2 className="font-medium">2) Sometime there is something hidden</h2>
         <p className="">
-          An H1 contains the flag but is styled invisible. Make it visible via
-          DevTools.
+          F12 and search for something hidden
         </p>
         <h1 id="easy2" style={{ visibility: "hidden" }}>
           {String.fromCharCode(
@@ -147,10 +146,9 @@ export default function Easy() {
       </section>
 
       <section className="mb-6">
-        <h2 className="font-medium">3) Base64 in JS</h2>
+        <h2 className="font-medium">3) Think about base 64 encoding</h2>
         <p className="">
-          A JS variable contains the base64-encoded flag. Find and decode it
-          (for example use atob).
+          Flag is in a js variable
         </p>
         {/* <pre className="mt-2 p-3 bg-black/5 rounded">window.easyFlagB64</pre> */}
       </section>
